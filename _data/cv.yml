@@ -1,16 +1,16 @@
 cv:
   name: Sami P. Heikkinen
   label: Senior Lecturer, LAB University of Applied Sciences
-  email: sami.heikkinen@lab.fi # TODO: replace with the address you want to publish
+  email: sami.heikkinen@lab.fi
   location: Lahti, Finland
   image: ""
-  summary: Senior Lecturer at LAB University of Applied Sciences and researcher in learning analytics, self-regulated learning, social network analysis, and service and tourism research. PhD from the University of Eastern Finland (2025). Associate editor of Frontiers in Education. Full publication list and author versions at samiheikkinen.com/publications.
+  summary: Researcher in learning analytics, self-regulated learning, and service and tourism research. PhD from the University of Eastern Finland (2025). Senior Lecturer at LAB University of Applied Sciences. Full publication list and author versions at [samiheikkinen.com/publications](https://samiheikkinen.com/publications/).
 
   social_networks:
     - network: ORCID
       username: 0000-0002-2283-1345
     - network: LinkedIn
-      username: heikkinensami # TODO: check that this is your profile
+      username: heikkinensami
 
   sections:
     Education:
@@ -19,89 +19,132 @@ cv:
         url: https://www.uef.fi/en
         area: Computer Science
         studyType: PhD
-        start_date: 2021 # TODO
+        start_date: 2021
         end_date: 2025
         highlights:
-          - "Dissertation: Using Learning Analytics to Capture Self-Regulation and the Complex Temporal Dynamics of its Correlates"
+          - "Dissertation: [Using Learning Analytics to Capture Self-Regulation and the Complex Temporal Dynamics of its Correlates](https://erepo.uef.fi/handle/123456789/34783)"
           - Defended 18 June 2025, opponent Professor Hanni Muukkonen (University of Oulu)
           - Doctoral research carried out in the learning analytics research group led by Associate Professor Mohammed Saqr
 
-      - institution: University of Eastern Finland # university of your MSc degree
+      - institution: University of Eastern Finland
         location: Kuopio, Finland
-        area: Economics and Business Administration
+        area: Economics and Business Administration (Innovation Management)
         studyType: MSc
-        start_date: 2013 # TODO
-        end_date: 2015 # TODO
+        start_date: 2013
+        end_date: 2015
+
+      - institution: Häme University of Applied Sciences
+        studyType: Vocational teacher studies
+        date: 2012
+
+      - institution: University of Jyväskylä
+        area: Musicology
+        studyType: Master of Arts
+        date: 2007
 
     Experience:
       - company: LAB University of Applied Sciences
-        position: Senior Lecturer and researcher
+        position: Senior Lecturer and Researcher
         location: Lahti, Finland
         url: https://lab.fi/en
-        start_date: 2015 # TODO
+        start_date: 2015
         end_date: present
-        summary: Member of the Growth & Commercialization research group led by Outi-Maaria Palo-oja.
+        summary: Growth & Commercialization research group.
         highlights:
-          - Research on learning analytics and self-regulated learning, social network analysis, tourism and service segmentation, cruise experience research, and LLM-based synthetic personas (silicon sampling)
-          - Teaching in Project management, service development, and creative problem solving. # TODO: add courses or programmes
+          - Teaching in project management, service development and creative problem solving
 
-      - company: Frontiers in Education
-        position: Associate Editor
-        start_date: 2025 # TODO
-        end_date: present
+      - company: Eindhoven University of Technology
+        position: Visiting Researcher
+        location: Eindhoven, the Netherlands
+        date: 2026
+        summary: October to November 2026
+
+      - company: Mikkeli University of Applied Sciences
+        position: Senior Lecturer
+        start_date: 2010
+        end_date: 2015
+        summary: Productization, innovation, entrepreneurship and service management; RDI projects.
+
+      - company: Central Ostrobothnia University of Applied Sciences
+        position: Project Manager and Project Secretary
+        start_date: 2008
+        end_date: 2010
+
+      - company: Central Ostrobothnia University of Applied Sciences
+        position: Acting Head of Education
+        start_date: 2007
+        end_date: 2008
 
     Projects:
-      - name: Cruise experience research, funded by Business Finland
-        summary: Research on cruise passengers' experience preferences and servicescape data. # TODO: add the project name and dates
+      - name: CruiseFlex, funded by Business Finland
+        summary: Cruise experience research.
         start_date: 2025
         end_date: present
-      - name: Erasmus+ BAIL project, Blended Intensive Programme (BIP) intensive week
-        summary: International intensive week organised within the Erasmus+ BAIL project. # TODO: add a one-line description and dates
+
+      - name: Erasmus+ BAIL project
+        summary: Blended Intensive Programme intensive week.
         start_date: 2023
         end_date: present
 
+      - name: Distance LAB
+        url: https://distancelab.eu/
+        summary: Development of a tool for assessing soft skills.
+        start_date: 2023
+        end_date: 2025
 
+    Editorial and review work:
+      - bullet: "**Associate Editor**, *Frontiers in Education*, Frontiers, 2025–present"
+      - bullet: "**Associate Editor**, [*Advanced Learning Analytics Methods: AI, Precision and Complexity*](https://lamethods.org/book2/), Springer, 2026"
+      - bullet: "**Proceedings Editor**, [International Conference on Smart Learning Environments (ICSLE 2025)](https://sites.uef.fi/learning-analytics/icsle-2025/), Joensuu, 2025"
+      - bullet: "**Editorial Assistant**, *International Journal of Experience Research*, Emerald Publishing, 2026–present"
+      - bullet: "**Peer reviewer, journals:** Acta Psychologica, Behavioral Sciences, BMC Public Health, British Journal of Educational Technology, Business and Professional Communication Quarterly, Cogent Education, Discover Education, Education and Information Technologies, Educational Psychology, European Journal of Engineering Education, Frontiers in Computer Science, Frontiers in Education, Frontiers in Medicine, Frontiers in Psychology, Higher Education, Humanities and Social Sciences Communications, IEEE Transactions on Learning Technologies, Industry and Higher Education, International Journal of Educational Technology in Higher Education, JMIR Medical Education, Journal of Education for Business, PLOS ONE, Research and Practice in Technology Enhanced Learning, Scientific Reports, Social Sciences & Humanities Open, Thinking Skills and Creativity"
+      - bullet: "**Peer reviewer, conferences:** AIRES 2027 Conference, Bled eConference, Educational Data Mining Conference, Finnish Learning Analytics and Artificial Intelligence in Education Conference, International Conference on Education Technology and Computers, International Conference on Smart Learning Environments, Learning Analytics and Knowledge Conference"
 
     Publications:
-      - title: Analysis of customer journey video data using eye-tracking and multimodal AI
-        publisher: InnoComp 2025, Communications in Computer and Information Science (Springer)
+      - title: "Why do recycling interventions fail? A systematic literature review"
+        publisher: Sustainable Environment
         releaseDate: 2026-01-01
-        url: https://doi.org/10.1007/978-3-032-12478-4_1
-        summary: With J. Väisänen, H. Kaikonen, S. Makkula and P. Markkanen.
+        url: https://doi.org/10.1080/27658511.2026.2679811
+        summary: With K. Isomäki and T. Salakka-Kontunen.
 
-      - title: Using Learning Analytics to Capture Self-Regulation and the Complex Temporal Dynamics of its Correlates
-        publisher: University of Eastern Finland (doctoral dissertation)
-        releaseDate: 2025-06-18
-        url: https://erepo.uef.fi/handle/123456789/34783
-        summary: Doctoral dissertation.
+      - title: "Useful but not novel? A mixed-methods user experience evaluation of automated feedback in a digital soft skills self-assessment tool"
+        publisher: Behaviour & Information Technology
+        releaseDate: 2026-01-01
+        url: https://doi.org/10.1080/0144929X.2026.2784248
 
-      - title: A longitudinal study of interplay between student engagement and self-regulation
+      - title: "The differences in students' perceptions and the traceable usage of learning resources"
+        publisher: Eleed
+        releaseDate: 2026-01-01
+        url: https://doi.org/10.57813/eleed.v1ise2026.259
+        summary: With P. Baltzar.
+
+      - title: "A longitudinal study of interplay between student engagement and self-regulation"
         publisher: International Journal of Educational Technology in Higher Education
-        releaseDate: 2025-04-08
+        releaseDate: 2025-01-01
         url: https://doi.org/10.1186/s41239-025-00523-3
         summary: With M. Saqr, J. Malmberg and M. Tedre.
 
-      - title: Validating the contemporary business soft skills instrument
+      - title: "Validating the contemporary business soft skills instrument"
         publisher: Business and Professional Communication Quarterly
-        releaseDate: 2025-02-01
+        releaseDate: 2025-01-01
         url: https://doi.org/10.1177/23294906251317717
         summary: With H. Myyryläinen.
 
-      - title: The interplay of engagement and learning regulation in online learning
-        publisher: Proceedings of TEEM 2024, Lecture Notes in Educational Technology (Springer)
-        releaseDate: 2024-10-01
-        url: https://doi.org/10.1007/978-981-96-5658-5_43
-        summary: With M. Saqr, J. Malmberg and M. Tedre.
+      - title: "Dynamics of self-regulated learning: The effectiveness of students' strategies across course periods"
+        publisher: Computers & Education
+        releaseDate: 2025-01-01
+        url: https://doi.org/10.1016/j.compedu.2025.105233
+        summary: With T. S. Cristea, C. Snijders, M. Saqr, U. Matzat, R. Conijn and A. Kleingeld.
 
       - title: "Sequence analysis and process mining perspectives to goal setting: What distinguishes business students with high and low self-efficacy beliefs?"
         publisher: Smart Learning Environments
-        releaseDate: 2024-09-13
+        releaseDate: 2024-01-01
         url: https://doi.org/10.1186/s40561-024-00327-4
         summary: With T. Cristea, M. Saqr, J. Malmberg, A. Kleingeld, C. Snijders, U. Matzat and M. Tedre.
 
-      - title: Supporting self-regulated learning with learning analytics interventions, a systematic literature review
+      - title: "Supporting self-regulated learning with learning analytics interventions: A systematic literature review"
         publisher: Education and Information Technologies
-        releaseDate: 2023-03-01
+        releaseDate: 2023-01-01
         url: https://doi.org/10.1007/s10639-022-11281-4
         summary: With M. Saqr, J. Malmberg and M. Tedre.
 
@@ -119,4 +162,4 @@ cv:
         summary: "Native speaker"
 
       - name: English
-        summary: "Professional working proficiency" # TODO: adjust if you prefer another wording
+        summary: "Professional working proficiency"
